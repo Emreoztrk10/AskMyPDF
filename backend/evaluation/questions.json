@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Bu dokümanın temel amacı nedir?",
+    "expected_document": "ornek-belge.pdf",
+    "expected_page": 1,
+    "expected_answer": "temel amaç"
+  },
+  {
+    "question": "What is the main objective of this document?",
+    "expected_document": "ornek-belge.pdf",
+    "expected_page": 1,
+    "expected_answer": "main objective"
+  }
+]
