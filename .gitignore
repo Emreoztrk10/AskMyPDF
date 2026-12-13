@@ -18,3 +18,8 @@ data/
 # Mac
 .DS_Store
 
+# Database and uploaded files
+*.db
+*.sqlite
+*.sqlite3
+uploads/
